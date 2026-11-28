@@ -169,7 +169,7 @@ Se aparecer algo como `v22.11.0`, está tudo certo. Se aparecer "comando não re
 **Jeito com Git (se você já tem o Git instalado):**
 
 ```bash
-git clone https://github.com/henriquecoelhome-source/CoC_Bot
+git clone https://github.com/henriquecoelhome-source/CoC_Bot.git
 cd SEU-REPOSITORIO
 ```
 
